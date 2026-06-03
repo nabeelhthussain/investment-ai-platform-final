@@ -1,0 +1,529 @@
+{
+  "ticker": "AKSO",
+  "company": "Aker Solutions ASA",
+  "extraction_method": "ESEF iXBRL",
+  "currency": "NOK",
+  "units": "as_reported_millions",
+  "years_extracted": [
+    2025,
+    2024,
+    2023
+  ],
+  "annual": {
+    "income_statement": [
+      {
+        "year": 2025,
+        "period_end": "2025-12-31",
+        "data": {
+          "data": {
+            "revenue": [
+              {
+                "period_end": "2025-12-31",
+                "value": 6.2202e+16,
+                "form": "annual_report",
+                "filed": "2025-12-31"
+              }
+            ],
+            "operating_income": [
+              {
+                "period_end": "2025-12-31",
+                "value": 3565000000000000.0,
+                "form": "annual_report",
+                "filed": "2025-12-31"
+              }
+            ],
+            "da": [
+              {
+                "period_end": "2025-12-31",
+                "value": 1452000000000000.0,
+                "form": "annual_report",
+                "filed": "2025-12-31"
+              }
+            ],
+            "interest_expense": [
+              {
+                "period_end": "2025-12-31",
+                "value": 363000000000000.0,
+                "form": "annual_report",
+                "filed": "2025-12-31"
+              }
+            ],
+            "net_income": [
+              {
+                "period_end": "2025-12-31",
+                "value": 2531000000000000.0,
+                "form": "annual_report",
+                "filed": "2025-12-31"
+              }
+            ],
+            "personnel_costs": [
+              {
+                "period_end": "2025-12-31",
+                "value": 1.3102e+16,
+                "form": "annual_report",
+                "filed": "2025-12-31"
+              }
+            ]
+          },
+          "source_concepts": {
+            "revenue": "ifrs-full:RevenueFromContractsWithCustomers",
+            "operating_income": "ifrs-full:ProfitLossFromOperatingActivities",
+            "da": "ifrs-full:DepreciationAndAmortisationExpense",
+            "interest_expense": "ifrs-full:FinanceCosts",
+            "net_income": "ifrs-full:ProfitLoss",
+            "personnel_costs": "ifrs-full:EmployeeBenefitsExpense"
+          }
+        }
+      },
+      {
+        "year": 2024,
+        "period_end": "2024-12-31",
+        "data": {
+          "data": {
+            "revenue": [
+              {
+                "period_end": "2024-12-31",
+                "value": 5.2202e+16,
+                "form": "annual_report",
+                "filed": "2024-12-31"
+              }
+            ],
+            "operating_income": [
+              {
+                "period_end": "2024-12-31",
+                "value": 3388000000000000.0,
+                "form": "annual_report",
+                "filed": "2024-12-31"
+              }
+            ],
+            "da": [
+              {
+                "period_end": "2024-12-31",
+                "value": 1158000000000000.0,
+                "form": "annual_report",
+                "filed": "2024-12-31"
+              }
+            ],
+            "interest_expense": [
+              {
+                "period_end": "2024-12-31",
+                "value": 39000000000000.0,
+                "form": "annual_report",
+                "filed": "2024-12-31"
+              }
+            ],
+            "net_income": [
+              {
+                "period_end": "2024-12-31",
+                "value": 2665000000000000.0,
+                "form": "annual_report",
+                "filed": "2024-12-31"
+              }
+            ],
+            "personnel_costs": [
+              {
+                "period_end": "2024-12-31",
+                "value": 1.2103e+16,
+                "form": "annual_report",
+                "filed": "2024-12-31"
+              }
+            ]
+          },
+          "source_concepts": {
+            "revenue": "ifrs-full:RevenueFromContractsWithCustomers",
+            "operating_income": "ifrs-full:ProfitLossFromOperatingActivities",
+            "da": "ifrs-full:DepreciationAndAmortisationExpense",
+            "interest_expense": "ifrs-full:FinanceCosts",
+            "net_income": "ifrs-full:ProfitLoss",
+            "personnel_costs": "ifrs-full:EmployeeBenefitsExpense"
+          }
+        }
+      },
+      {
+        "year": 2023,
+        "period_end": "2023-12-31",
+        "data": {
+          "data": {
+            "revenue": [
+              {
+                "period_end": "2023-12-31",
+                "value": 3.5882e+16,
+                "form": "annual_report",
+                "filed": "2023-12-31"
+              }
+            ],
+            "operating_income": [
+              {
+                "period_end": "2023-12-31",
+                "value": 422000000000000.0,
+                "form": "annual_report",
+                "filed": "2023-12-31"
+              }
+            ],
+            "da": [
+              {
+                "period_end": "2023-12-31",
+                "value": 684000000000000.0,
+                "form": "annual_report",
+                "filed": "2023-12-31"
+              }
+            ],
+            "interest_expense": [
+              {
+                "period_end": "2023-12-31",
+                "value": 392000000000000.0,
+                "form": "annual_report",
+                "filed": "2023-12-31"
+              }
+            ],
+            "net_income": [
+              {
+                "period_end": "2023-12-31",
+                "value": 1.1525e+16,
+                "form": "annual_report",
+                "filed": "2023-12-31"
+              }
+            ],
+            "personnel_costs": [
+              {
+                "period_end": "2023-12-31",
+                "value": 1.0757e+16,
+                "form": "annual_report",
+                "filed": "2023-12-31"
+              }
+            ]
+          },
+          "source_concepts": {
+            "revenue": "ifrs-full:RevenueFromContractsWithCustomers",
+            "operating_income": "ifrs-full:ProfitLossFromOperatingActivities",
+            "da": "ifrs-full:DepreciationAndAmortisationExpense",
+            "interest_expense": "ifrs-full:FinanceCosts",
+            "net_income": "ifrs-full:ProfitLoss",
+            "personnel_costs": "ifrs-full:EmployeeBenefitsExpense"
+          }
+        }
+      }
+    ],
+    "balance_sheet": [
+      {
+        "year": 2025,
+        "period_end": "2025-12-31",
+        "data": {
+          "data": {
+            "total_assets": [
+              {
+                "period_end": "2025-12-31",
+                "value": 3.8351e+16,
+                "form": "annual_report",
+                "filed": "2025-12-31"
+              }
+            ],
+            "current_assets": [
+              {
+                "period_end": "2025-12-31",
+                "value": 2.1527e+16,
+                "form": "annual_report",
+                "filed": "2025-12-31"
+              }
+            ],
+            "cash": [
+              {
+                "period_end": "2025-12-31",
+                "value": 2860000000000000.0,
+                "form": "annual_report",
+                "filed": "2025-12-31"
+              }
+            ],
+            "total_liabilities": [
+              {
+                "period_end": "2025-12-31",
+                "value": 2.7105e+16,
+                "form": "annual_report",
+                "filed": "2025-12-31"
+              }
+            ],
+            "current_liabilities": [
+              {
+                "period_end": "2025-12-31",
+                "value": 2.2928e+16,
+                "form": "annual_report",
+                "filed": "2025-12-31"
+              }
+            ],
+            "equity": [
+              {
+                "period_end": "2025-12-31",
+                "value": 532000000000000.0,
+                "form": "annual_report",
+                "filed": "2025-12-31"
+              }
+            ]
+          },
+          "source_concepts": {
+            "total_assets": "ifrs-full:Assets",
+            "current_assets": "ifrs-full:CurrentAssets",
+            "cash": "ifrs-full:CashAndCashEquivalents",
+            "total_liabilities": "ifrs-full:Liabilities",
+            "current_liabilities": "ifrs-full:CurrentLiabilities",
+            "equity": "ifrs-full:Equity"
+          }
+        }
+      },
+      {
+        "year": 2024,
+        "period_end": "2024-12-31",
+        "data": {
+          "data": {
+            "total_assets": [
+              {
+                "period_end": "2024-12-31",
+                "value": 3.6157e+16,
+                "form": "annual_report",
+                "filed": "2024-12-31"
+              }
+            ],
+            "current_assets": [
+              {
+                "period_end": "2024-12-31",
+                "value": 1.7876e+16,
+                "form": "annual_report",
+                "filed": "2024-12-31"
+              }
+            ],
+            "cash": [
+              {
+                "period_end": "2024-12-31",
+                "value": 6003000000000000.0,
+                "form": "annual_report",
+                "filed": "2024-12-31"
+              }
+            ],
+            "total_liabilities": [
+              {
+                "period_end": "2024-12-31",
+                "value": 2.5031e+16,
+                "form": "annual_report",
+                "filed": "2024-12-31"
+              }
+            ],
+            "current_liabilities": [
+              {
+                "period_end": "2024-12-31",
+                "value": 2.1146e+16,
+                "form": "annual_report",
+                "filed": "2024-12-31"
+              }
+            ],
+            "equity": [
+              {
+                "period_end": "2024-12-31",
+                "value": 532000000000000.0,
+                "form": "annual_report",
+                "filed": "2024-12-31"
+              }
+            ]
+          },
+          "source_concepts": {
+            "total_assets": "ifrs-full:Assets",
+            "current_assets": "ifrs-full:CurrentAssets",
+            "cash": "ifrs-full:CashAndCashEquivalents",
+            "total_liabilities": "ifrs-full:Liabilities",
+            "current_liabilities": "ifrs-full:CurrentLiabilities",
+            "equity": "ifrs-full:Equity"
+          }
+        }
+      },
+      {
+        "year": 2023,
+        "period_end": "2023-12-31",
+        "data": {
+          "data": {
+            "total_assets": [
+              {
+                "period_end": "2023-12-31",
+                "value": 4.1253e+16,
+                "form": "annual_report",
+                "filed": "2023-12-31"
+              }
+            ],
+            "current_assets": [
+              {
+                "period_end": "2023-12-31",
+                "value": 2.3996e+16,
+                "form": "annual_report",
+                "filed": "2023-12-31"
+              }
+            ],
+            "cash": [
+              {
+                "period_end": "2023-12-31",
+                "value": 6170000000000000.0,
+                "form": "annual_report",
+                "filed": "2023-12-31"
+              }
+            ],
+            "total_liabilities": [
+              {
+                "period_end": "2023-12-31",
+                "value": 2.23e+16,
+                "form": "annual_report",
+                "filed": "2023-12-31"
+              }
+            ],
+            "current_liabilities": [
+              {
+                "period_end": "2023-12-31",
+                "value": 1.8226e+16,
+                "form": "annual_report",
+                "filed": "2023-12-31"
+              }
+            ],
+            "long_term_debt": [
+              {
+                "period_end": "2023-12-31",
+                "value": 0.0,
+                "form": "annual_report",
+                "filed": "2023-12-31"
+              }
+            ],
+            "equity": [
+              {
+                "period_end": "2023-12-31",
+                "value": 532000000000000.0,
+                "form": "annual_report",
+                "filed": "2023-12-31"
+              }
+            ]
+          },
+          "source_concepts": {
+            "total_assets": "ifrs-full:Assets",
+            "current_assets": "ifrs-full:CurrentAssets",
+            "cash": "ifrs-full:CashAndCashEquivalents",
+            "total_liabilities": "ifrs-full:Liabilities",
+            "current_liabilities": "ifrs-full:CurrentLiabilities",
+            "long_term_debt": "ifrs-full:Borrowings",
+            "equity": "ifrs-full:Equity"
+          }
+        }
+      }
+    ],
+    "cash_flow": [
+      {
+        "year": 2025,
+        "period_end": "2025-12-31",
+        "data": {
+          "data": {
+            "operating_cf": [
+              {
+                "period_end": "2025-12-31",
+                "value": 2614000000000000.0,
+                "form": "annual_report",
+                "filed": "2025-12-31"
+              }
+            ],
+            "investing_cf": [
+              {
+                "period_end": "2025-12-31",
+                "value": 905000000000000.0,
+                "form": "annual_report",
+                "filed": "2025-12-31"
+              }
+            ],
+            "financing_cf": [
+              {
+                "period_end": "2025-12-31",
+                "value": -2460000000000000.0,
+                "form": "annual_report",
+                "filed": "2025-12-31"
+              }
+            ]
+          },
+          "source_concepts": {
+            "operating_cf": "ifrs-full:CashFlowsFromUsedInOperatingActivities",
+            "investing_cf": "ifrs-full:CashFlowsFromUsedInInvestingActivities",
+            "financing_cf": "ifrs-full:CashFlowsFromUsedInFinancingActivities"
+          }
+        }
+      },
+      {
+        "year": 2024,
+        "period_end": "2024-12-31",
+        "data": {
+          "data": {
+            "operating_cf": [
+              {
+                "period_end": "2024-12-31",
+                "value": 3107000000000000.0,
+                "form": "annual_report",
+                "filed": "2024-12-31"
+              }
+            ],
+            "investing_cf": [
+              {
+                "period_end": "2024-12-31",
+                "value": 5876000000000000.0,
+                "form": "annual_report",
+                "filed": "2024-12-31"
+              }
+            ],
+            "financing_cf": [
+              {
+                "period_end": "2024-12-31",
+                "value": -1.2387e+16,
+                "form": "annual_report",
+                "filed": "2024-12-31"
+              }
+            ]
+          },
+          "source_concepts": {
+            "operating_cf": "ifrs-full:CashFlowsFromUsedInOperatingActivities",
+            "investing_cf": "ifrs-full:CashFlowsFromUsedInInvestingActivities",
+            "financing_cf": "ifrs-full:CashFlowsFromUsedInFinancingActivities"
+          }
+        }
+      },
+      {
+        "year": 2023,
+        "period_end": "2023-12-31",
+        "data": {
+          "data": {
+            "operating_cf": [
+              {
+                "period_end": "2023-12-31",
+                "value": 6216000000000000.0,
+                "form": "annual_report",
+                "filed": "2023-12-31"
+              }
+            ],
+            "investing_cf": [
+              {
+                "period_end": "2023-12-31",
+                "value": -4147000000000000.0,
+                "form": "annual_report",
+                "filed": "2023-12-31"
+              }
+            ],
+            "financing_cf": [
+              {
+                "period_end": "2023-12-31",
+                "value": -2483000000000000.0,
+                "form": "annual_report",
+                "filed": "2023-12-31"
+              }
+            ]
+          },
+          "source_concepts": {
+            "operating_cf": "ifrs-full:CashFlowsFromUsedInOperatingActivities",
+            "investing_cf": "ifrs-full:CashFlowsFromUsedInInvestingActivities",
+            "financing_cf": "ifrs-full:CashFlowsFromUsedInFinancingActivities"
+          }
+        }
+      }
+    ]
+  },
+  "validation": [
+    "\u2713 Revenue extracted for 2025: 62,202,000,000,000,000 NOK",
+    "\u2713 Revenue extracted for 2024: 52,202,000,000,000,000 NOK",
+    "\u2713 Revenue extracted for 2023: 35,882,000,000,000,000 NOK"
+  ]
+}

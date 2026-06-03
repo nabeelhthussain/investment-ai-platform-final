@@ -1,0 +1,1540 @@
+{
+  "ticker": "SOC",
+  "company": "Sable Offshore Corp",
+  "extraction_method": "SEC EDGAR XBRL Company Facts API",
+  "currency": "USD",
+  "units": "as_reported",
+  "annual": {
+    "income_statement": {
+      "data": {
+        "revenue": [
+          {
+            "period_end": "2025-12-31",
+            "period_start": "2025-01-01",
+            "value": 0,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2024-12-31",
+            "period_start": "2024-02-14",
+            "value": 0,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2023-12-31",
+            "period_start": "2023-01-01",
+            "value": 0,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          }
+        ],
+        "operating_expenses": [
+          {
+            "period_end": "2025-12-31",
+            "period_start": "2025-01-01",
+            "value": 408283000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2024-12-31",
+            "period_start": "2024-02-14",
+            "value": 326751000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2023-12-31",
+            "period_start": "2023-01-01",
+            "value": 94474000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          }
+        ],
+        "ebitda_proxy": [
+          {
+            "period_end": "2025-12-31",
+            "period_start": "2025-01-01",
+            "value": -408283000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2024-12-31",
+            "period_start": "2024-02-14",
+            "value": -326751000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2023-12-31",
+            "period_start": "2023-01-01",
+            "value": -94474000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2022-12-31",
+            "period_start": "2022-01-01",
+            "value": -6150199,
+            "form": "10-K",
+            "filed": "2024-03-28",
+            "accn": "0001193125-24-080879"
+          },
+          {
+            "period_end": "2021-12-31",
+            "period_start": "2021-01-01",
+            "value": -1682816,
+            "form": "10-K",
+            "filed": "2023-03-31",
+            "accn": "0001193125-23-088251"
+          }
+        ],
+        "operating_income": [
+          {
+            "period_end": "2025-12-31",
+            "period_start": "2025-01-01",
+            "value": -408283000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2024-12-31",
+            "period_start": "2024-02-14",
+            "value": -326751000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2023-12-31",
+            "period_start": "2023-01-01",
+            "value": -94474000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2022-12-31",
+            "period_start": "2022-01-01",
+            "value": -6150199,
+            "form": "10-K",
+            "filed": "2024-03-28",
+            "accn": "0001193125-24-080879"
+          },
+          {
+            "period_end": "2021-12-31",
+            "period_start": "2021-01-01",
+            "value": -1682816,
+            "form": "10-K",
+            "filed": "2023-03-31",
+            "accn": "0001193125-23-088251"
+          }
+        ],
+        "net_income": [
+          {
+            "period_end": "2025-12-31",
+            "period_start": "2025-01-01",
+            "value": -410162000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2024-12-31",
+            "period_start": "2024-02-14",
+            "value": -617278000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2023-12-31",
+            "period_start": "2023-01-01",
+            "value": -93673000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2022-12-31",
+            "period_start": "2022-01-01",
+            "value": -2590948,
+            "form": "10-K",
+            "filed": "2024-03-28",
+            "accn": "0001193125-24-080879"
+          },
+          {
+            "period_end": "2021-12-31",
+            "period_start": "2021-01-01",
+            "value": 4273078,
+            "form": "10-K",
+            "filed": "2023-03-31",
+            "accn": "0001193125-23-088251"
+          }
+        ]
+      },
+      "source_concepts": {
+        "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "operating_expenses": "OperatingExpenses",
+        "ebitda_proxy": "OperatingIncomeLoss",
+        "operating_income": "OperatingIncomeLoss",
+        "net_income": "NetIncomeLoss"
+      }
+    },
+    "balance_sheet": {
+      "data": {
+        "total_assets": [
+          {
+            "period_end": "2026-03-31",
+            "period_start": "",
+            "value": 1729882000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-12-31",
+            "period_start": "",
+            "value": 1740822000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-09-30",
+            "period_start": "",
+            "value": 1649634000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2025-06-30",
+            "period_start": "",
+            "value": 1772038000,
+            "form": "10-Q",
+            "filed": "2025-08-12",
+            "accn": "0001831481-25-000064"
+          },
+          {
+            "period_end": "2025-03-31",
+            "period_start": "",
+            "value": 1562192000,
+            "form": "10-Q",
+            "filed": "2025-05-09",
+            "accn": "0001831481-25-000033"
+          },
+          {
+            "period_end": "2024-12-31",
+            "period_start": "",
+            "value": 1583172000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2024-09-30",
+            "period_start": "",
+            "value": 1473134000,
+            "form": "10-Q",
+            "filed": "2024-11-14",
+            "accn": "0001831481-24-000011"
+          },
+          {
+            "period_end": "2024-06-30",
+            "period_start": "",
+            "value": 1240911000,
+            "form": "10-Q",
+            "filed": "2024-08-13",
+            "accn": "0001831481-24-000007"
+          }
+        ],
+        "current_assets": [
+          {
+            "period_end": "2026-03-31",
+            "period_start": "",
+            "value": 85013000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-12-31",
+            "period_start": "",
+            "value": 135702000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-09-30",
+            "period_start": "",
+            "value": 78019000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2025-06-30",
+            "period_start": "",
+            "value": 308244000,
+            "form": "10-Q",
+            "filed": "2025-08-12",
+            "accn": "0001831481-25-000064"
+          },
+          {
+            "period_end": "2025-03-31",
+            "period_start": "",
+            "value": 245069000,
+            "form": "10-Q",
+            "filed": "2025-05-09",
+            "accn": "0001831481-25-000033"
+          },
+          {
+            "period_end": "2024-12-31",
+            "period_start": "",
+            "value": 355275000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2024-09-30",
+            "period_start": "",
+            "value": 344150000,
+            "form": "10-Q",
+            "filed": "2024-11-14",
+            "accn": "0001831481-24-000011"
+          },
+          {
+            "period_end": "2024-06-30",
+            "period_start": "",
+            "value": 167092000,
+            "form": "10-Q",
+            "filed": "2024-08-13",
+            "accn": "0001831481-24-000007"
+          }
+        ],
+        "cash": [
+          {
+            "period_end": "2026-03-31",
+            "period_start": "",
+            "value": 52168000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-12-31",
+            "period_start": "",
+            "value": 97684000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-09-30",
+            "period_start": "",
+            "value": 41629000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2025-06-30",
+            "period_start": "",
+            "value": 247141000,
+            "form": "10-Q",
+            "filed": "2025-08-12",
+            "accn": "0001831481-25-000064"
+          },
+          {
+            "period_end": "2025-03-31",
+            "period_start": "",
+            "value": 188987000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2024-12-31",
+            "period_start": "",
+            "value": 300384000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2024-09-30",
+            "period_start": "",
+            "value": 288232000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2024-06-30",
+            "period_start": "",
+            "value": 112069000,
+            "form": "10-Q",
+            "filed": "2025-08-12",
+            "accn": "0001831481-25-000064"
+          }
+        ],
+        "total_liabilities": [
+          {
+            "period_end": "2026-03-31",
+            "period_start": "",
+            "value": 1308019000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-12-31",
+            "period_start": "",
+            "value": 1206519000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-09-30",
+            "period_start": "",
+            "value": 1301551000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2025-06-30",
+            "period_start": "",
+            "value": 1326411000,
+            "form": "10-Q",
+            "filed": "2025-08-12",
+            "accn": "0001831481-25-000064"
+          },
+          {
+            "period_end": "2025-03-31",
+            "period_start": "",
+            "value": 1281486000,
+            "form": "10-Q",
+            "filed": "2025-05-09",
+            "accn": "0001831481-25-000033"
+          },
+          {
+            "period_end": "2024-12-31",
+            "period_start": "",
+            "value": 1198987000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2024-09-30",
+            "period_start": "",
+            "value": 1305635000,
+            "form": "10-Q",
+            "filed": "2024-11-14",
+            "accn": "0001831481-24-000011"
+          },
+          {
+            "period_end": "2024-06-30",
+            "period_start": "",
+            "value": 1118864000,
+            "form": "10-Q",
+            "filed": "2024-08-13",
+            "accn": "0001831481-24-000007"
+          }
+        ],
+        "current_liabilities": [
+          {
+            "period_end": "2026-03-31",
+            "period_start": "",
+            "value": 1077810000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-12-31",
+            "period_start": "",
+            "value": 1023425000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-09-30",
+            "period_start": "",
+            "value": 1061700000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2025-06-30",
+            "period_start": "",
+            "value": 1062439000,
+            "form": "10-Q",
+            "filed": "2025-08-12",
+            "accn": "0001831481-25-000064"
+          },
+          {
+            "period_end": "2025-03-31",
+            "period_start": "",
+            "value": 146929000,
+            "form": "10-Q",
+            "filed": "2025-05-09",
+            "accn": "0001831481-25-000033"
+          },
+          {
+            "period_end": "2024-12-31",
+            "period_start": "",
+            "value": 120671000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2024-09-30",
+            "period_start": "",
+            "value": 98270000,
+            "form": "10-Q",
+            "filed": "2024-11-14",
+            "accn": "0001831481-24-000011"
+          },
+          {
+            "period_end": "2024-06-30",
+            "period_start": "",
+            "value": 61259000,
+            "form": "10-Q",
+            "filed": "2024-08-13",
+            "accn": "0001831481-24-000007"
+          }
+        ],
+        "long_term_debt": [
+          {
+            "period_end": "2025-12-31",
+            "period_start": "",
+            "value": 0,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2025-09-30",
+            "period_start": "",
+            "value": 0,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2025-06-30",
+            "period_start": "",
+            "value": 0,
+            "form": "10-Q",
+            "filed": "2025-08-12",
+            "accn": "0001831481-25-000064"
+          },
+          {
+            "period_end": "2025-03-31",
+            "period_start": "",
+            "value": 854552000,
+            "form": "10-Q",
+            "filed": "2025-05-09",
+            "accn": "0001831481-25-000033"
+          },
+          {
+            "period_end": "2024-12-31",
+            "period_start": "",
+            "value": 833542000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2024-09-30",
+            "period_start": "",
+            "value": 814421000,
+            "form": "10-Q",
+            "filed": "2024-11-14",
+            "accn": "0001831481-24-000011"
+          },
+          {
+            "period_end": "2024-06-30",
+            "period_start": "",
+            "value": 790377000,
+            "form": "10-Q",
+            "filed": "2024-08-13",
+            "accn": "0001831481-24-000007"
+          },
+          {
+            "period_end": "2024-03-31",
+            "period_start": "",
+            "value": 771202000,
+            "form": "10-Q",
+            "filed": "2024-05-15",
+            "accn": "0001193125-24-139428"
+          }
+        ],
+        "total_debt": [
+          {
+            "period_end": "2025-12-31",
+            "period_start": "",
+            "value": 0,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2025-09-30",
+            "period_start": "",
+            "value": 0,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2025-06-30",
+            "period_start": "",
+            "value": 0,
+            "form": "10-Q",
+            "filed": "2025-08-12",
+            "accn": "0001831481-25-000064"
+          },
+          {
+            "period_end": "2025-03-31",
+            "period_start": "",
+            "value": 854552000,
+            "form": "10-Q",
+            "filed": "2025-05-09",
+            "accn": "0001831481-25-000033"
+          },
+          {
+            "period_end": "2024-12-31",
+            "period_start": "",
+            "value": 833542000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2024-09-30",
+            "period_start": "",
+            "value": 814421000,
+            "form": "10-Q",
+            "filed": "2024-11-14",
+            "accn": "0001831481-24-000011"
+          },
+          {
+            "period_end": "2024-06-30",
+            "period_start": "",
+            "value": 790377000,
+            "form": "10-Q",
+            "filed": "2024-08-13",
+            "accn": "0001831481-24-000007"
+          },
+          {
+            "period_end": "2024-03-31",
+            "period_start": "",
+            "value": 771202000,
+            "form": "10-Q",
+            "filed": "2024-05-15",
+            "accn": "0001193125-24-139428"
+          }
+        ],
+        "stockholders_equity": [
+          {
+            "period_end": "2026-03-31",
+            "period_start": "",
+            "value": 421863000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-12-31",
+            "period_start": "",
+            "value": 534303000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-09-30",
+            "period_start": "",
+            "value": 348083000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2025-06-30",
+            "period_start": "",
+            "value": 445627000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2025-03-31",
+            "period_start": "",
+            "value": 280706000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2024-12-31",
+            "period_start": "",
+            "value": 384185000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2024-09-30",
+            "period_start": "",
+            "value": 167499000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2024-06-30",
+            "period_start": "",
+            "value": 122047000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          }
+        ],
+        "retained_earnings": [
+          {
+            "period_end": "2026-03-31",
+            "period_start": "",
+            "value": -1305484000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-12-31",
+            "period_start": "",
+            "value": -1108458000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-09-30",
+            "period_start": "",
+            "value": -1046284000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2025-06-30",
+            "period_start": "",
+            "value": -935906000,
+            "form": "10-Q",
+            "filed": "2025-08-12",
+            "accn": "0001831481-25-000064"
+          },
+          {
+            "period_end": "2025-03-31",
+            "period_start": "",
+            "value": -807840000,
+            "form": "10-Q",
+            "filed": "2025-05-09",
+            "accn": "0001831481-25-000033"
+          },
+          {
+            "period_end": "2024-12-31",
+            "period_start": "",
+            "value": -698296000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2024-09-30",
+            "period_start": "",
+            "value": -682129000,
+            "form": "10-Q",
+            "filed": "2024-11-14",
+            "accn": "0001831481-24-000011"
+          },
+          {
+            "period_end": "2024-06-30",
+            "period_start": "",
+            "value": -426559000,
+            "form": "10-Q",
+            "filed": "2024-08-13",
+            "accn": "0001831481-24-000007"
+          }
+        ],
+        "accumulated_deficit": [
+          {
+            "period_end": "2026-03-31",
+            "period_start": "",
+            "value": -1305484000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-12-31",
+            "period_start": "",
+            "value": -1108458000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-09-30",
+            "period_start": "",
+            "value": -1046284000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2025-06-30",
+            "period_start": "",
+            "value": -935906000,
+            "form": "10-Q",
+            "filed": "2025-08-12",
+            "accn": "0001831481-25-000064"
+          },
+          {
+            "period_end": "2025-03-31",
+            "period_start": "",
+            "value": -807840000,
+            "form": "10-Q",
+            "filed": "2025-05-09",
+            "accn": "0001831481-25-000033"
+          },
+          {
+            "period_end": "2024-12-31",
+            "period_start": "",
+            "value": -698296000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2024-09-30",
+            "period_start": "",
+            "value": -682129000,
+            "form": "10-Q",
+            "filed": "2024-11-14",
+            "accn": "0001831481-24-000011"
+          },
+          {
+            "period_end": "2024-06-30",
+            "period_start": "",
+            "value": -426559000,
+            "form": "10-Q",
+            "filed": "2024-08-13",
+            "accn": "0001831481-24-000007"
+          }
+        ]
+      },
+      "source_concepts": {
+        "total_assets": "Assets",
+        "current_assets": "AssetsCurrent",
+        "cash": "CashAndCashEquivalentsAtCarryingValue",
+        "total_liabilities": "Liabilities",
+        "current_liabilities": "LiabilitiesCurrent",
+        "long_term_debt": "LongTermDebt",
+        "total_debt": "LongTermDebt",
+        "stockholders_equity": "StockholdersEquity",
+        "retained_earnings": "RetainedEarningsAccumulatedDeficit",
+        "accumulated_deficit": "RetainedEarningsAccumulatedDeficit"
+      }
+    },
+    "cash_flow": {
+      "data": {
+        "operating_cf": [
+          {
+            "period_end": "2025-12-31",
+            "period_start": "2025-01-01",
+            "value": -351702000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2024-12-31",
+            "period_start": "2024-02-14",
+            "value": -162968000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2023-12-31",
+            "period_start": "2023-01-01",
+            "value": -70098000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2022-12-31",
+            "period_start": "2022-01-01",
+            "value": -1714430,
+            "form": "10-K",
+            "filed": "2024-03-28",
+            "accn": "0001193125-24-080879"
+          },
+          {
+            "period_end": "2021-12-31",
+            "period_start": "2021-01-01",
+            "value": -2007824,
+            "form": "10-K",
+            "filed": "2023-03-31",
+            "accn": "0001193125-23-088251"
+          }
+        ],
+        "investing_cf": [
+          {
+            "period_end": "2025-12-31",
+            "period_start": "2025-01-01",
+            "value": -417624000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2024-12-31",
+            "period_start": "2024-02-14",
+            "value": -276247000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2023-12-31",
+            "period_start": "2023-01-01",
+            "value": 0,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2022-12-31",
+            "period_start": "2022-01-01",
+            "value": 786918,
+            "form": "10-K",
+            "filed": "2024-03-28",
+            "accn": "0001193125-24-080879"
+          },
+          {
+            "period_end": "2021-12-31",
+            "period_start": "2021-01-01",
+            "value": -287500000,
+            "form": "10-K",
+            "filed": "2023-03-31",
+            "accn": "0001193125-23-088251"
+          }
+        ],
+        "financing_cf": [
+          {
+            "period_end": "2025-12-31",
+            "period_start": "2025-01-01",
+            "value": 531238000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2024-12-31",
+            "period_start": "2024-02-14",
+            "value": 721653000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2023-12-31",
+            "period_start": "2023-01-01",
+            "value": 70098000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          },
+          {
+            "period_end": "2022-12-31",
+            "period_start": "2022-01-01",
+            "value": 705000,
+            "form": "10-K",
+            "filed": "2024-03-28",
+            "accn": "0001193125-24-080879"
+          },
+          {
+            "period_end": "2021-12-31",
+            "period_start": "2021-01-01",
+            "value": 289821578,
+            "form": "10-K",
+            "filed": "2023-03-31",
+            "accn": "0001193125-23-088251"
+          }
+        ]
+      },
+      "source_concepts": {
+        "operating_cf": "NetCashProvidedByUsedInOperatingActivities",
+        "investing_cf": "NetCashProvidedByUsedInInvestingActivities",
+        "financing_cf": "NetCashProvidedByUsedInFinancingActivities"
+      }
+    }
+  },
+  "quarterly": {
+    "income_statement": {
+      "data": {
+        "revenue": [
+          {
+            "period_end": "2024-03-31",
+            "period_start": "2024-02-14",
+            "value": 0,
+            "form": "10-Q",
+            "filed": "2024-05-15",
+            "accn": "0001193125-24-139428"
+          }
+        ],
+        "operating_expenses": [
+          {
+            "period_end": "2026-03-31",
+            "period_start": "2026-01-01",
+            "value": 120025000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-09-30",
+            "period_start": "2025-01-01",
+            "value": 308067000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2025-06-30",
+            "period_start": "2025-01-01",
+            "value": 188684000,
+            "form": "10-Q",
+            "filed": "2025-08-12",
+            "accn": "0001831481-25-000064"
+          },
+          {
+            "period_end": "2025-03-31",
+            "period_start": "2025-01-01",
+            "value": 59796000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2024-09-30",
+            "period_start": "2024-02-14",
+            "value": 275987000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2024-06-30",
+            "period_start": "2024-02-14",
+            "value": 221378000,
+            "form": "10-Q",
+            "filed": "2025-08-12",
+            "accn": "0001831481-25-000064"
+          },
+          {
+            "period_end": "2024-03-31",
+            "period_start": "2024-02-14",
+            "value": 159143000,
+            "form": "10-Q",
+            "filed": "2025-05-09",
+            "accn": "0001831481-25-000033"
+          },
+          {
+            "period_end": "2024-02-13",
+            "period_start": "2024-01-01",
+            "value": 11661000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          }
+        ],
+        "ebitda_proxy": [
+          {
+            "period_end": "2026-03-31",
+            "period_start": "2026-01-01",
+            "value": -118754000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-09-30",
+            "period_start": "2025-01-01",
+            "value": -308067000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2025-06-30",
+            "period_start": "2025-01-01",
+            "value": -188684000,
+            "form": "10-Q",
+            "filed": "2025-08-12",
+            "accn": "0001831481-25-000064"
+          },
+          {
+            "period_end": "2025-03-31",
+            "period_start": "2025-01-01",
+            "value": -59796000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2024-09-30",
+            "period_start": "2024-02-14",
+            "value": -275987000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2024-06-30",
+            "period_start": "2024-02-14",
+            "value": -221378000,
+            "form": "10-Q",
+            "filed": "2025-08-12",
+            "accn": "0001831481-25-000064"
+          },
+          {
+            "period_end": "2024-03-31",
+            "period_start": "2024-02-14",
+            "value": -159143000,
+            "form": "10-Q",
+            "filed": "2025-05-09",
+            "accn": "0001831481-25-000033"
+          },
+          {
+            "period_end": "2024-02-13",
+            "period_start": "2024-01-01",
+            "value": -11661000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          }
+        ],
+        "operating_income": [
+          {
+            "period_end": "2026-03-31",
+            "period_start": "2026-01-01",
+            "value": -118754000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-09-30",
+            "period_start": "2025-01-01",
+            "value": -308067000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2025-06-30",
+            "period_start": "2025-01-01",
+            "value": -188684000,
+            "form": "10-Q",
+            "filed": "2025-08-12",
+            "accn": "0001831481-25-000064"
+          },
+          {
+            "period_end": "2025-03-31",
+            "period_start": "2025-01-01",
+            "value": -59796000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2024-09-30",
+            "period_start": "2024-02-14",
+            "value": -275987000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2024-06-30",
+            "period_start": "2024-02-14",
+            "value": -221378000,
+            "form": "10-Q",
+            "filed": "2025-08-12",
+            "accn": "0001831481-25-000064"
+          },
+          {
+            "period_end": "2024-03-31",
+            "period_start": "2024-02-14",
+            "value": -159143000,
+            "form": "10-Q",
+            "filed": "2025-05-09",
+            "accn": "0001831481-25-000033"
+          },
+          {
+            "period_end": "2024-02-13",
+            "period_start": "2024-01-01",
+            "value": -11661000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          }
+        ],
+        "net_income": [
+          {
+            "period_end": "2026-03-31",
+            "period_start": "2026-01-01",
+            "value": -197026000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-09-30",
+            "period_start": "2025-01-01",
+            "value": -347988000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2025-06-30",
+            "period_start": "2025-04-01",
+            "value": -128066000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2025-03-31",
+            "period_start": "2025-01-01",
+            "value": -109544000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2024-09-30",
+            "period_start": "2024-02-14",
+            "value": -601111000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2024-06-30",
+            "period_start": "2024-04-01",
+            "value": -165436000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2024-03-31",
+            "period_start": "2024-02-15",
+            "value": -180105000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2024-02-13",
+            "period_start": "2024-01-01",
+            "value": -11789000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          }
+        ]
+      },
+      "source_concepts": {
+        "revenue": "Revenues",
+        "operating_expenses": "OperatingExpenses",
+        "ebitda_proxy": "OperatingIncomeLoss",
+        "operating_income": "OperatingIncomeLoss",
+        "net_income": "NetIncomeLoss"
+      }
+    },
+    "cash_flow": {
+      "data": {
+        "operating_cf": [
+          {
+            "period_end": "2026-03-31",
+            "period_start": "2026-01-01",
+            "value": -82224000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-09-30",
+            "period_start": "2025-01-01",
+            "value": -253574000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2025-06-30",
+            "period_start": "2025-01-01",
+            "value": -142948000,
+            "form": "10-Q",
+            "filed": "2025-08-12",
+            "accn": "0001831481-25-000064"
+          },
+          {
+            "period_end": "2025-03-31",
+            "period_start": "2025-01-01",
+            "value": -47935000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2024-09-30",
+            "period_start": "2024-02-14",
+            "value": -125509000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2024-06-30",
+            "period_start": "2024-02-14",
+            "value": -125509000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2024-03-31",
+            "period_start": "2024-02-14",
+            "value": -36129000,
+            "form": "10-Q",
+            "filed": "2025-05-09",
+            "accn": "0001831481-25-000033"
+          },
+          {
+            "period_end": "2024-02-13",
+            "period_start": "2024-01-01",
+            "value": -22474000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          }
+        ],
+        "investing_cf": [
+          {
+            "period_end": "2026-03-31",
+            "period_start": "2026-01-01",
+            "value": -21050000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-09-30",
+            "period_start": "2025-01-01",
+            "value": -323093000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2025-06-30",
+            "period_start": "2025-01-01",
+            "value": -192982000,
+            "form": "10-Q",
+            "filed": "2025-08-12",
+            "accn": "0001831481-25-000064"
+          },
+          {
+            "period_end": "2025-03-31",
+            "period_start": "2025-01-01",
+            "value": -63304000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2024-09-30",
+            "period_start": "2024-02-14",
+            "value": -222728000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2024-06-30",
+            "period_start": "2024-02-14",
+            "value": -222728000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2024-03-31",
+            "period_start": "2024-02-14",
+            "value": -204094000,
+            "form": "10-Q",
+            "filed": "2025-05-09",
+            "accn": "0001831481-25-000033"
+          },
+          {
+            "period_end": "2024-02-13",
+            "period_start": "2024-01-01",
+            "value": 0,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          }
+        ],
+        "financing_cf": [
+          {
+            "period_end": "2026-03-31",
+            "period_start": "2026-01-01",
+            "value": 57758000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2025-09-30",
+            "period_start": "2025-01-01",
+            "value": 282524000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2025-06-30",
+            "period_start": "2025-01-01",
+            "value": 282933000,
+            "form": "10-Q",
+            "filed": "2025-08-12",
+            "accn": "0001831481-25-000064"
+          },
+          {
+            "period_end": "2025-03-31",
+            "period_start": "2025-01-01",
+            "value": -36000,
+            "form": "10-Q",
+            "filed": "2026-05-06",
+            "accn": "0001831481-26-000049"
+          },
+          {
+            "period_end": "2024-09-30",
+            "period_start": "2024-02-14",
+            "value": 618387000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2024-06-30",
+            "period_start": "2024-02-14",
+            "value": 618387000,
+            "form": "10-Q",
+            "filed": "2025-11-13",
+            "accn": "0001831481-25-000103"
+          },
+          {
+            "period_end": "2024-03-31",
+            "period_start": "2024-02-14",
+            "value": 395989000,
+            "form": "10-Q",
+            "filed": "2025-05-09",
+            "accn": "0001831481-25-000033"
+          },
+          {
+            "period_end": "2024-02-13",
+            "period_start": "2024-01-01",
+            "value": 22474000,
+            "form": "10-K",
+            "filed": "2026-02-27",
+            "accn": "0001831481-26-000026"
+          }
+        ]
+      },
+      "source_concepts": {
+        "operating_cf": "NetCashProvidedByUsedInOperatingActivities",
+        "investing_cf": "NetCashProvidedByUsedInInvestingActivities",
+        "financing_cf": "NetCashProvidedByUsedInFinancingActivities"
+      }
+    }
+  },
+  "derived_metrics": {
+    "net_debt": {
+      "value": -52168000,
+      "formula": "total_debt - cash",
+      "total_debt": 0,
+      "cash": 52168000
+    }
+  },
+  "validation": [
+    "\u2713 Balance sheet balances (within 1% tolerance)"
+  ],
+  "xbrl_concepts_used": {
+    "income_statement": {
+      "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "operating_expenses": "OperatingExpenses",
+      "ebitda_proxy": "OperatingIncomeLoss",
+      "operating_income": "OperatingIncomeLoss",
+      "net_income": "NetIncomeLoss"
+    },
+    "balance_sheet": {
+      "total_assets": "Assets",
+      "current_assets": "AssetsCurrent",
+      "cash": "CashAndCashEquivalentsAtCarryingValue",
+      "total_liabilities": "Liabilities",
+      "current_liabilities": "LiabilitiesCurrent",
+      "long_term_debt": "LongTermDebt",
+      "total_debt": "LongTermDebt",
+      "stockholders_equity": "StockholdersEquity",
+      "retained_earnings": "RetainedEarningsAccumulatedDeficit",
+      "accumulated_deficit": "RetainedEarningsAccumulatedDeficit"
+    },
+    "cash_flow": {
+      "operating_cf": "NetCashProvidedByUsedInOperatingActivities",
+      "investing_cf": "NetCashProvidedByUsedInInvestingActivities",
+      "financing_cf": "NetCashProvidedByUsedInFinancingActivities"
+    }
+  }
+}

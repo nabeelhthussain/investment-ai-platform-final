@@ -1,0 +1,16 @@
+{
+  "ticker": "SOC",
+  "as_of": "2026-05-25",
+  "currency": "USD",
+  "extraction_method": "SEC EDGAR XBRL Company Facts API",
+  "key_figures": {
+    "revenue": 0,
+    "net_income": -410162000,
+    "cash": 52168000,
+    "total_assets": 1729882000,
+    "operating_cf": -351702000
+  },
+  "derived": {
+    "net_debt": -52168000
+  }
+}
